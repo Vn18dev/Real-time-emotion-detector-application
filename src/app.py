@@ -209,9 +209,9 @@ def run_app() -> None:
 
         detector_backend = st.selectbox(
             "Face Detector",
-            options=["haar", "mediapipe"],
+            options=["haar"],
             index=0,
-            help="Haar Cascade is fastest on CPU; MediaPipe is more robust to head angles.",
+            help="Haar Cascade is the deployment-safe CPU face detector.",
         )
 
         confidence_threshold = st.slider(

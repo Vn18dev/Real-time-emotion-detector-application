@@ -8,3 +8,4 @@ textColor = "#F8FAFC"
 [server]
 headless = true
 enableCORS = false
+enableXsrfProtection = false
