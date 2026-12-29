@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Datasets (keep directory structure via .gitkeep)
+dataset/raw/*.csv
+dataset/raw/ferplus/*
+!dataset/raw/.gitkeep
+!dataset/raw/ferplus/.gitkeep
+dataset/processed/**/*.png
+dataset/processed/**/*.jpg
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
